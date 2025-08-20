@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0d0d1a, #1a1a2e);
+  color: #fff;
+}
+/* Navigation */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: rgba(20,20,35,0.85);
+  backdrop-filter: blur(10px);
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00e0ff;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+}
+nav ul li {
+  margin-left: 1.5rem;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+nav ul li a:hover,
+.active {
+  color: #00e0ff;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: url('images/logo-bg.jpg') center/cover no-repeat;
+  background-blend-mode: overlay;
+  background-color: rgba(0,0,0,0.7);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #00e0ff;
+  text-shadow: 0 0 12px rgba(0,224,255,0.8);
+}
+
+.content {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.content h2 {
+  color: #00e0ff;
+  margin-top: 2rem;
+}
+
+.content p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Logo Gallery */
+.logo-gallery {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.logo-gallery h2 {
+  color: #00e0ff;
+  margin-bottom: 1.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  background: #111;
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,224,255,0.6);
+}
+
+/* CTA Section */
+.cta {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(0,224,255,0.1);
+  margin-top: 3rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.cta h2 {
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: #00e0ff;
+  color: #0d0d1a;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0d0d1a;
+  color: #00e0ff;
+  border: 1px solid #00e0ff;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.9rem;
+  color: #aaa;
+}
